@@ -1,12 +1,16 @@
+:root {
+    --bg-accent-light: #F7E4E7;
+}
+
 body {
   background-color: #FCF5D9;
   font-family: 'Nunito Sans', sans-serif;
-  color: #362A2B
+  color: #362A2B;
 }
 
 h1, h2, h3 {
   font-family: 'Platypi', serif;
-  color: #6E4B40
+  color: #6E4B40;
 }
 
 header {
@@ -40,6 +44,10 @@ nav {
 nav a {
   color: #362A2B;
   text-decoration: none;
+}
+
+nav a:hover {
+  background-color: var(--bg-accent-light);
 }
 
 nav a[aria-current="page"] {

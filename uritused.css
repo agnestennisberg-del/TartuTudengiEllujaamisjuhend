@@ -1,24 +1,18 @@
 :root {
-  --bg-vanilla: #FAF4DB;
-  --bg-accent-light: #F4E1E4;
-  --text-heading: #5D3E25;
-  --text-body: #231F1E;
-  --accent-pink: #E1A3A7;
-  --accent-pink-hover: #d48c91;
+  --bg-vanilla: #FCF5D9;
+  --bg-accent-light: #F7E4E7;
+  --text-heading: #6E4B40;
+  --text-body: #362A2B;
+  --accent-pink: #E8AAAB;
 }
 
 body {
-  background-color: var(--bg-vanilla);
-  color: var(--text-body);
-  font-family: 'Nunito Sans', sans-serif;
   line-height: 1.65;
   margin: 0;
   padding: 0;
 }
 
 h1, h2, h3 {
-  font-family: 'Platypi', serif;
-  color: var(--text-heading);
   margin-top: 0;
 }
 
@@ -32,49 +26,6 @@ h2 {
 h3 {
   font-size: 1.25rem;
   margin-bottom: 0.6rem;
-}
-
-header {
-  text-align: center;
-  padding: 2rem 1rem 1.5rem;
-  border-bottom: 1px solid rgba(93, 62, 37, 0.15);
-}
-
-.site-subtitle {
-  letter-spacing: 0.2em;
-  font-weight: 700;
-  color: var(--text-heading);
-  margin: 0 0 0.25rem;
-}
-
-header h1 {
-  font-size: 2.3rem;
-  margin-bottom: 1.2rem;
-}
-
-nav {
-  display: flex;
-  justify-content: center;
-  gap: 1rem;
-  flex-wrap: wrap;
-}
-
-nav a {
-  text-decoration: none;
-  color: var(--text-body);
-  font-weight: 600;
-  padding: 0.5rem 1.2rem;
-  border-radius: 999px;
-  transition: background-color 0.2s ease;
-}
-
-nav a:hover {
-  background-color: var(--bg-accent-light);
-}
-
-nav a[aria-current="page"] {
-  background-color: var(--accent-pink);
-  color: var(--text-body);
 }
 
 main {
@@ -215,12 +166,4 @@ section {
 
 .step-box li {
   margin-bottom: 0.45rem;
-}
-
-footer {
-  text-align: center;
-  padding: 1.5rem;
-  border-top: 1px solid rgba(93, 62, 37, 0.15);
-  font-size: 0.9rem;
-  color: var(--text-heading);
 }
