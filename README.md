@@ -1,1 +1,2 @@
-Tartu tudengi ellujäämisjuhend on loodud eelkõige Tartu Ülikooli esmakursuslastele ja uutele tudengitele. Veebilehe eesmärk on koondada ühte kohta tudengieluks vajalikud lingid, kasulikud nõuanded ning teave Tartu õppimis- ja ajaveetmisvõimaluste kohta, et muuta ülikoolieluga kohanemine lihtsamaks.
+Tartu tudengi ellujäämisjuhend on loodud eelkõige Tartu Ülikooli esmakursuslastele ja uutele tudengitele, kuid pakub kasulikku infot ka vanemate kursuste üliõpilastele, kes soovivad oma tudengielu rikastada. 
+Veebilehe eesmärk on koondada ühte kohta tudengieluks vajalikud lingid, kasulikud nõuanded ning teave Tartu õppimis- ja ajaveetmisvõimaluste kohta, et muuta ülikoolieluga kohanemine lihtsamaks.
