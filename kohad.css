@@ -1,0 +1,33 @@
+.place-card {
+    background-color: #F7E4E7;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 3px 5px 10px rgba(0, 0, 0, 0.15);
+}
+
+.place-card .place-content {
+    display: flex;
+    gap: 20px;
+    width: 250px;
+}
+
+.place-content img, .place-content iframe {
+    width: 250px;
+    height: 200px;
+}
+
+.place-content img {
+    object-fit: cover;
+}
+
+.places-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+main {
+    max-width: 1200px;
+    margin: 0 auto;
+    margin-top: 50px;
+}
