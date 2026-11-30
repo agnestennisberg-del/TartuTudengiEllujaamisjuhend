@@ -1,0 +1,226 @@
+:root {
+  --bg-vanilla: #FAF4DB;
+  --bg-accent-light: #F4E1E4;
+  --text-heading: #5D3E25;
+  --text-body: #231F1E;
+  --accent-pink: #E1A3A7;
+  --accent-pink-hover: #d48c91;
+}
+
+body {
+  background-color: var(--bg-vanilla);
+  color: var(--text-body);
+  font-family: 'Nunito Sans', sans-serif;
+  line-height: 1.65;
+  margin: 0;
+  padding: 0;
+}
+
+h1, h2, h3 {
+  font-family: 'Platypi', serif;
+  color: var(--text-heading);
+  margin-top: 0;
+}
+
+h2 {
+  font-size: 1.75rem;
+  border-bottom: 2px solid var(--accent-pink);
+  padding-bottom: 0.4rem;
+  margin-bottom: 1rem;
+}
+
+h3 {
+  font-size: 1.25rem;
+  margin-bottom: 0.6rem;
+}
+
+header {
+  text-align: center;
+  padding: 2rem 1rem 1.5rem;
+  border-bottom: 1px solid rgba(93, 62, 37, 0.15);
+}
+
+.site-subtitle {
+  letter-spacing: 0.2em;
+  font-weight: 700;
+  color: var(--text-heading);
+  margin: 0 0 0.25rem;
+}
+
+header h1 {
+  font-size: 2.3rem;
+  margin-bottom: 1.2rem;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+nav a {
+  text-decoration: none;
+  color: var(--text-body);
+  font-weight: 600;
+  padding: 0.5rem 1.2rem;
+  border-radius: 999px;
+  transition: background-color 0.2s ease;
+}
+
+nav a:hover {
+  background-color: var(--bg-accent-light);
+}
+
+nav a[aria-current="page"] {
+  background-color: var(--accent-pink);
+  color: var(--text-body);
+}
+
+main {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 2rem 1.25rem 4rem;
+}
+
+section {
+  margin-bottom: 3.5rem;
+}
+
+.intro-section {
+  background-color: var(--bg-accent-light);
+  padding: 2rem;
+  border-radius: 16px;
+}
+
+.quick-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+  margin-top: 1.25rem;
+}
+
+.btn-accent {
+  display: inline-block;
+  background-color: var(--accent-pink);
+  color: var(--text-body);
+  text-decoration: none;
+  font-weight: 700;
+  padding: 0.6rem 1.2rem;
+  border-radius: 10px;
+  transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+.btn-accent:hover {
+  background-color: var(--accent-pink-hover);
+  transform: translateY(-2px);
+}
+
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.25rem;
+}
+
+.info-card {
+  background-color: var(--bg-accent-light);
+  padding: 1.5rem;
+  border-radius: 14px;
+  border: 1px solid rgba(93, 62, 37, 0.1);
+}
+
+.tag {
+  display: inline-block;
+  background-color: var(--accent-pink);
+  color: var(--text-body);
+  font-size: 0.8rem;
+  font-weight: 700;
+  padding: 0.2rem 0.7rem;
+  border-radius: 999px;
+  margin-bottom: 0.75rem;
+}
+
+.filter-buttons {
+  display: flex;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+  margin-bottom: 1rem;
+}
+
+.filter-btn {
+  background-color: var(--bg-accent-light);
+  color: var(--text-body);
+  border: 1px solid var(--accent-pink);
+  font-family: 'Nunito Sans', sans-serif;
+  font-weight: 700;
+  font-size: 0.95rem;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+  background-color: var(--accent-pink);
+}
+
+.table-wrapper {
+  overflow-x: auto;
+  border-radius: 12px;
+  border: 1px solid rgba(93, 62, 37, 0.15);
+}
+
+.event-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: var(--bg-accent-light);
+  text-align: left;
+}
+
+.event-table th {
+  background-color: var(--accent-pink);
+  color: var(--text-heading);
+  font-family: 'Platypi', serif;
+  padding: 0.9rem 1rem;
+}
+
+.event-table td {
+  padding: 0.85rem 1rem;
+  border-top: 1px solid rgba(93, 62, 37, 0.12);
+}
+
+.korp-steps {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+}
+
+.step-box {
+  background-color: var(--bg-accent-light);
+  padding: 1.5rem 1.75rem;
+  border-radius: 14px;
+  border-left: 5px solid var(--accent-pink);
+}
+
+.highlight-step {
+  border-left: 6px solid var(--text-heading);
+}
+
+.step-box ul,
+.step-box ol {
+  margin: 0.5rem 0 0;
+  padding-left: 1.3rem;
+}
+
+.step-box li {
+  margin-bottom: 0.45rem;
+}
+
+footer {
+  text-align: center;
+  padding: 1.5rem;
+  border-top: 1px solid rgba(93, 62, 37, 0.15);
+  font-size: 0.9rem;
+  color: var(--text-heading);
+}
