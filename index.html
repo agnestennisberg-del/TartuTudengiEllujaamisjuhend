@@ -21,7 +21,7 @@
     </nav>
   </header>
   <main>
-    <section>
+    <section class="quick-links">
       <h2>Kiirlingid</h2>
       <div class="sticky-notes">
         <a href="https://ois2.ut.ee/" class="sticky-note-link" target="_blank">
@@ -50,11 +50,35 @@
         </a>
       </div>
     </section>
-    <section>
-      <h2>Õppenõuanded</h2>
-      <p>Vaimne ja füüsiline tervis on õppimise vundament. Enne õppesessiooni veendu, et oled piisavalt maganud ja söönud.</p>
-    </section>
+    <div class="study-weather">
+      <div class="study-cards">
+        <section>
+          <img src="images/paperclip.svg" alt=""/>
+          <h2>Õppenõuanded</h2>
+          <p class="study-tip">Vaimne ja füüsiline tervis on õppimise vundament. Enne õppesessiooni veendu, et oled piisavalt maganud ja söönud.</p>
+          <button class="next-tip"> Järgmine nõuanne ↻</button>
+        </section>
+        <section>
+          <img src="images/paperclip.svg" alt=""/>
+          <h2>Päeva mõttetera</h2>
+          <p class="quote-text">“Õppimine on nagu sõudmine vastutuult: kui sa ei liigu edasi, siis liigud tagasi.” – Benjamin Britten</p>
+        </section>
+      </div>
+      <section class="weather-card">
+        <h2>Ilm Tartus</h2>
+        <div class="temp-icon">
+          <p class="weather-temp">7℃</p>
+          <img class="weather-icon" src="images/cloud.svg" alt="Ilma ikoon">
+        </div>
+        <p class="weather-desc">Pilves</p>
+      </section>
+    </div>
   </main>
+<footer>
+  <p>Õppenõuanded põhinevad <a href="https://www.learningscientists.org/blog" target="_blank">The Learning Scientists</a>'i artiklitel</p>
+  <p>Napoli jäätis · Tartu tudengi ellujäämisjuhend · 2026</p>
+</footer>
 
+<script src="script.js"></script>
 </body>
 </html>

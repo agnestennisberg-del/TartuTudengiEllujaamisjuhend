@@ -56,3 +56,119 @@
   margin-top: 0;
 }
 
+h2 {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.quick-links {
+  margin-top: 70px;
+  margin-bottom: 80px;
+}
+
+.study-cards {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+}
+
+.study-cards section {
+  width: 420px;
+  height: 260px;
+  border-radius: 6px;
+  box-shadow: 3px 5px 10px rgba(0, 0, 0, 0.15);
+  text-align: center;
+  flex-direction: column;
+  justify-content: center;
+  display: flex;
+  gap: 20px;
+  position: relative;
+  align-items: center;
+}
+
+.quote-text {
+  font-style: italic;
+}
+
+.study-cards button {
+  background-color: #E8AAAB;
+  color: #362A2B;
+  border-radius: 4px;
+  padding: 10px 20px;
+  border: none;
+  transition: background-color 0.2s ease, color 0.2s ease;
+  cursor: pointer;
+}
+
+.study-cards h2,
+.study-cards p {
+  margin: 0;
+}
+
+.study-cards img {
+  position: absolute;
+  top: -14%;
+  left: 5%;
+  width: 60px;
+}
+
+.study-cards button:hover {
+  background-color: #6E4B40;
+  color: #F7E4E7;
+}
+
+.study-cards section:first-child {
+  background-color: #F7E4E7;
+}
+
+.study-cards section:last-child {
+  background-color: #FFFDF2;
+}
+
+.weather-card {
+  width: 260px;
+  height: auto;
+  background-color: #F7E4E7;
+  box-shadow: 3px 5px 10px rgba(0, 0, 0, 0.15);
+  margin-left: auto;
+  text-align: left;
+  padding: 15px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.temp-icon {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.weather-card .weather-desc {
+  margin-top: 15px;
+}
+
+.weather-temp {
+  font-size: 36px;
+  color: #362A2B;
+}
+
+.weather-card h2,
+.weather-card p {
+  margin: 0;
+}
+
+.study-weather {
+  width: 880px;
+  margin-left: auto;
+  margin-right: auto;
+  flex-direction: column;
+  gap: 40px;
+  display: flex;
+}
+
+.weather-icon {
+  width: 48px;
+  height: auto;
+}

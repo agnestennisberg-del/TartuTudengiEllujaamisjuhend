@@ -46,3 +46,10 @@ nav a[aria-current="page"] {
   border-bottom: 3px solid #6E4B40;
   padding-bottom: 5px;
 }
+
+footer {
+  text-align: center;
+  border-top: 1px solid #6E4B40;
+  padding-top: 20px;
+  margin-top: 65px;
+}
