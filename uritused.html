@@ -3,18 +3,18 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Tudengi ellujäämisjuhend - Üritused</title>
-  <link rel="stylesheet" href="common.css" />
-  <link rel="stylesheet" href="index.css" />
+  <title>Tudengi ellujäämisjuhend - Üritused ja organisatsioonid</title>
+  <link rel="stylesheet" href="common.css">
+  <link rel="stylesheet" href="uritused.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Platypi:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
 </head>
 <body>
   <header>
-    <p>TARTU</p>
+    <p class="site-subtitle">TARTU</p>
     <h1>Tudengi ellujäämisjuhend</h1>
-    <nav>
+    <nav aria-label="Peamenüü">
       <a href="index.html">Avaleht</a>
       <a href="kohad.html">Kohad</a>
       <a href="uritused.html" aria-current="page">Üritused</a>
@@ -22,15 +22,179 @@
   </header>
 
   <main>
-    <section>
-      <h2>Tudengielu üritused ja sündmused</h2>
-      <p>Siit leiad olulisemad sündmused Tartu tudengielus.</p>
+    <section class="intro-section">
+      <h2>Tudengielu, üritused ja organisatsioonid</h2>
+      <p>Tartu ei ole ainult loengud ja eksamid, suur osa ülikoolikogemusest toimub väljaspool õppehooneid. Siit leiad lihtsa ülevaate tähtsamatest üritustest, erialaseltsidest ning akadeemilistest korporatsioonidest</p>
+      
+      <div class="quick-links">
+        <a href="#kalender" class="btn-accent">Vaata ürituste kalendrit</a>
+        <a href="#korbid" class="btn-accent">Kuidas saada värve?</a>
+        <a href="https://www.facebook.com/groups/tartutudengid" target="_blank" rel="noopener" class="btn-accent">Tartu Tudengid FB grupp ↗</a>
+      </div>
+    </section>
 
-      <article>
-        <h3>Tartu Tudengipäevad</h3>
-        <p>Iga-aastane kevad- ja sügisfestival täis võistlusi ja meelelahutust.</p>
-      </article>
+    <section class="events-section">
+      <h2>Tartu tähtsaimad tudengiüritused</h2>
+      <div class="cards-grid">
+        <article class="info-card">
+          <span class="tag">Sügis &amp; Kevad</span>
+          <h3>Tartu Tudengipäevad</h3>
+          <p>Nädala kestev festival, kus kogu linn kuulub tudengitele. Kevadel toimub legendaarne <strong>Öölaulupidu</strong>, paadiralli Emajõel ja kastironimine. Sügisel on fookuses rebaste ristimine, pubiralli ja mälumängud. Enamik üritusi on tasuta</p>
+        </article>
+
+        <article class="info-card">
+          <span class="tag">30. aprill – 1. mai</span>
+          <h3>Volbriöö (Korpide öö)</h3>
+          <p>Aasta kõige pöörasem öö Tartus. Linnapea annab võimu üheks ööks tudengitele, toimub tõrvikurongkäik ja keskööl avavad peaaegu kõik korporatsioonid ja seltsid oma uksed külalistele. See on parim võimalus näha korpide siseelu ilma kohustusteta</p>
+        </article>
+
+        <article class="info-card">
+          <span class="tag">September</span>
+          <h3>Rebastenädal &amp; Rebaste ristimine</h3>
+          <p>Iga teaduskond ja instituut korraldab oma esmakursuslastele tutvumisõhtuid, orienteerumisi ja rebaste ristimise. Mine kindlasti kohale, sest just sealt leiad uusi sõpru pingevabas keskkonnas, kellega saab eksameid üle elada või koolimaja peal vältida</p>
+        </article>
+
+        <article class="info-card">
+          <span class="tag">Aastaringselt</span>
+          <h3>OLE ROHKEM. Tudengimess</h3>
+          <p>Septembri alguses Raekoja platsil või Küüni tänaval toimuv laat, kus kõik Tartu tudengiorganisatsioonid on väljas. Saad näost näkku küsida, millega nad tegelevad, süüa tasuta kommi ja panna end kirja külalisõhtutele. Organisatsioonid tihti korraldavad ka interaktiivseid mänge või tegevusi, mis annavad parema ülevaate nende tegevustest</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="kalender" class="calendar-section">
+      <h2>Akadeemilise aasta ürituste kalender</h2>
+      
+      <div class="filter-buttons" role="group" aria-label="Filtreeri üritusi">
+        <button type="button" class="filter-btn active" onclick="filtreeriUritusi('koik', this)">Kõik üritused</button>
+        <button type="button" class="filter-btn" onclick="filtreeriUritusi('sugis', this)">Sügissemester</button>
+        <button type="button" class="filter-btn" onclick="filtreeriUritusi('kevad', this)">Kevadsemester</button>
+      </div>
+
+      <div class="table-wrapper">
+        <table class="event-table" id="urituste-tabel">
+          <thead>
+            <tr>
+              <th>Millal?</th>
+              <th>Üritus</th>
+              <th>Mida seal tehakse?</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr data-hooaeg="sugis">
+              <td><strong>September (algus)</strong></td>
+              <td>Õppeaasta avaaktus &amp; OLE ROHKEM. mess</td>
+              <td>Tutvud ülikooli ja kõigi organisatsioonidega ühes kohas</td>
+            </tr>
+            <tr data-hooaeg="sugis">
+              <td><strong>September (keskpaik)</strong></td>
+              <td>Korpide ja seltside külalisõhtud</td>
+              <td>Tasuta snäkid, tutvumine liikmetega ja tihti ka majatuurid ajaloolistes hoonetes ning väike ajalootund ka lisaks (Kõiki üritusi soovitame jälgida Facebookist või Instagramist. Korporatsioonid postitavad oma üritusi juba septembri alguses)</td>
+            </tr>
+            <tr data-hooaeg="sugis">
+              <td><strong>September (lõpp)</strong></td>
+              <td>Sügisesed Tudengipäevad</td>
+              <td>Rebaste ristimine, tantsuõhtud, mälumängud ja spordivõistlused. Isegi kui ei ole alguses tahtmist osaleda, siis alati soovitame lihtsalt vaatama minna ja kaasa elama</td>
+            </tr>
+            <tr data-hooaeg="sugis">
+              <td><strong>1. detsember</strong></td>
+              <td>Rahvusülikooli aastapäeva tõrvikurongkäik</td>
+              <td>Pidulik rongkäik Vanemuise eest peahoone ette + uhke ülikooli ball</td>
+            </tr>
+            <tr data-hooaeg="kevad">
+              <td><strong>Veebruar (keskpaik)</strong></td>
+              <td>Kevadised külalisõhtud</td>
+              <td>Teine võimalus õppeaastas korporatsioonide ja seltsidega liituda</td>
+            </tr>
+            <tr data-hooaeg="kevad">
+              <td><strong>24. veebruar</strong></td>
+              <td>Vabariigi aastapäeva lipuheiskamine</td>
+              <td>Varahommikul Tähetorni juures koos korpide, seltside ja kooridega</td>
+            </tr>
+            <tr data-hooaeg="kevad">
+              <td><strong>Aprilli lõpp</strong></td>
+              <td>Kevadised Tudengipäevad &amp; Öölaulupidu</td>
+              <td>Aasta suurim festival: paadiralli, kastironimine ja ühislaulmine</td>
+            </tr>
+            <tr data-hooaeg="kevad">
+              <td><strong>30. aprill</strong></td>
+              <td>Volbriöö</td>
+              <td>Kõik korporatsioonid on külalistele avatud. Peod kestavad varahommikuni</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="orgs-section">
+      <h2>Tudengiorganisatsioonid vs Korporatsioonid</h2>
+      <p>Tartus jagunevad tudengite ühendused laias laastus kaheks: kaasaegsed eriala-/huviorganisatsioonid ja traditsioonilised akadeemilised organisatsioonid (korpid ja seltsid)</p>
+
+      <div class="cards-grid">
+        <article class="info-card">
+          <h3>Erialaseltsid (nt MAT-INF, Bioteaduste Üliõpilaste Selts, EAÜS jpm)</h3>
+          <p><strong>Mis need on?</strong> Sinu enda eriala tudengite koondised (nt informaatikutele ja matemaatikutele <em>MITS</em>)</p>
+          <p><strong>Mida tehakse?</strong> Korraldatakse filmiõhtuid, ettevõtete külastusi ja tutvustusi( mis on väga kasulikud tulevikus, praktikakoha saamise juures ), lauamänguõhtuid ja mentorklubisid, kus vanemad tudengid aitavad esmakursuslasi õppimisega ja sisseelamisega</p>
+          <p><strong>Riietus ja liitumine:</strong> Täiesti vaba riietus. Liituda saab tavaliselt septembris ja veebruaris täites lihtsa veebivormi</p>
+        </article>
+
+        <article class="info-card">
+          <h3>Huviorganisatsioonid (nt Ülikooli Kultuuriklubi, OLE ROHKEM. tiim, Tartu Ülikooli Väitlusklubi)</h3>
+          <p><strong>Mis need on?</strong> Üleülikoolilised seltskonnad, mis keskenduvad konkreetsele tegevusele või eesmärgile, nagu Tartu Tudengipäevade korraldamisele, tudengielu rikastamisele või väitlemisele</p>
+          <p><strong>Mida tehakse?</strong> Keelekohvikud, väljasõidud Eestis, rahvusvahelised peod, töötoad ja projektide juhtimine</p>
+          <p><strong>Riietus ja liitumine:</strong> Vaba riietus. Liitumine toimub semestri alguses värbamisperioodil (tihti väikese vestlusega või läbides väikese ülesande)</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="korbid" class="korp-guide">
+      <h2>Akadeemilised korporatsioonid ja seltsid</h2>
+      <p>Korporatsioonid (meestekorpid nagu Sakala, Vironia, Ugala ja naiskorpid nagu Filiae Patriae, Indla, Amicitia) ning üliõpilasseltsid (EÜS, Veljesto) võivad tunduda uuele tudengile natukene salapärased, kuid tegelikult on kõik üpris lihtne ning see on ideaalne viis leida endale uus sõber ja mõttekaaslane</p>
+
+      <div class="korp-steps">
+        <div class="step-box">
+          <h3>1. Millal ja kuidas saab liituda?</h3>
+          <p>Liituda saab kaks korda aastas: <strong>septembris</strong> ja <strong>veebruaris</strong>, kui toimuvad külalisõhtud. Külalisõhtu on täiesti tasuta ja ei kohusta sind millekski, vaid pigem annab võimaluse tunnetada korporatsiooni olemust, tutvuda ajaloo ning kommetega ja isegi laulda paar laulu</p>
+          <p>Tavaliselt korraldavad korporatsioonid mitu külalisõhtut, kuid soovitame minna võimalikult paljudele, sest mõningates korporatsioonides on kohustus käia rohkem kui ühel üritusel ja nii tekib ka parem arusaam, kas see on just ideaalne koht sulle, et avaldus esitada </p>
+        </div>
+
+        <div class="step-box">
+          <h3>2. Mida selga panna?</h3>
+          <p>Korporatsioonides hinnatakse viisakat stiili:</p>
+          <ul>
+            <li><strong>Külalisõhtul:</strong> Viisakas riietus (triiksärk, viigipüksid/seelik või viisakas kleit; teksad ja tossud jäta koju)</li>
+            <li><strong>Igapäevaselt majas ja üritustel:</strong> Meestel ülikond ja lips, naistel viisakas kleit, seelik või kostüüm. Tänaval kantakse oma organisatsiooni värviteklit (mütsi)</li>
+          </ul>
+        </div>
+
+        <div class="step-box">
+          <h3>3. Peamised tegevused ja traditsioonid</h3>
+          <ul>
+            <li><strong>Õllelaud / Koosviibimine:</strong> Ühine istumine pika laua taga, kus lauldakse tudengilaule, peetakse kõnesid ja räägitakse juttu</li>
+            <li><strong>Rebasetund:</strong> Iganädalane tund uutele liikmetele, kus õpitakse selgeks organisatsiooni ajalugu, laulud ja kombed</li>
+            <li><strong>Tantsukursused ja ballid:</strong> Koos teiste korporatsioonidega õpitakse seltskonnatantse ja korraldatakse pidulikke balle</li>
+            <li><strong>Kommerss:</strong> Kaks korda aastas toimuv kõige pidulikum vennastuspidu, kuhu tulevad kokku ka vilistlased (lõpetanud liikmed)</li>
+          </ul>
+        </div>
+
+        <div class="step-box highlight-step">
+          <h3>4. Kuidas saada täisväärtuslikuks värvidega liikmeks?</h3>
+          <p>Liitudes ei saa sa kohe värvilist teklit ja linti (värve), vaid sinust saab <strong>rebane</strong> (noorteliige). Rebaseaeg kestab tavaliselt <strong>1–2 semestrit</strong>. Et saada täisväärtuslikuks liikmeks ehk <strong>värvikandjaks</strong>, pead läbima järgmised sammud:</p>
+          <ol>
+            <li><strong>Käi kohal:</strong> Osale aktiivselt rebasetundides ja üritustel (kogu vajalikud osalemispunktid)</li>
+            <li><strong>Õpi selgeks põhitõed:</strong> Tee selgeks oma organisatsiooni ajalugu, põhimõtted ja tähtsamad laulud (lõpus on väike rebaste eksam)</li>
+            <li><strong>Kirjuta referaat omal vabal valikul:</strong> Teemaks võid valida ükskõik mida su hing ihaldab, aga see ei tohi olla seotud sinu erialaga. Referaadi pead esitama ka oma korbi liikmetele. Teemadeks on olnud näiteks unenäod või naba tähtsus meie igapäeva elus</li>
+            <li><strong>Kinnita oma soovi:</strong> Kui kohustused on täidetud ja vanemad liikmed hääletavad poolt, antakse sulle pidulikult üle värvitekkel ja värvilint. Oledki eluaegne täisliige ning said just endale teise pere!</li>
+          </ol>
+        </div>
+      </div>
     </section>
   </main>
+
+  <footer>
+    <p>&copy; 2026 Tartu Tudengi Ellujäämisjuhend | Rühm Napoli Jäätis</p>
+  </footer>
+
+  <script src="uritused.js"></script>
 </body>
 </html>
