@@ -61,3 +61,12 @@ footer {
   padding-top: 20px;
   margin-top: 65px;
 }
+
+main a, footer a {
+  color: #6E4B40;
+  text-decoration: none;
+}
+
+main a:hover:not(.sticky-note-link), footer a:hover {
+  text-decoration: underline;
+}
